@@ -1,0 +1,68 @@
+.glosule-panel {
+  box-sizing: border-box;
+  width: 174px;
+  display: grid;
+  gap: 6px;
+  background: #fff;
+  color: #212121;
+  border: 1px solid #dedede;
+  border-radius: 14px;
+  padding: 7px;
+  font:
+    14px/1.3 system-ui,
+    sans-serif;
+}
+
+.glosule-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5px;
+  padding: 3px 6px;
+  border-radius: 9px;
+  background: #eee;
+}
+
+.glosule-wordmark {
+  margin: 0;
+  font:
+    italic 400 16px/1.15 "Playfair Display",
+    Georgia,
+    serif;
+}
+
+.glosule-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 5px;
+}
+
+.glosule-action {
+  min-height: 26px;
+  padding: 3px 6px;
+  border: 1px solid #dadada;
+  border-radius: 999px;
+  background: #eee;
+  color: inherit;
+  cursor: pointer;
+  font:
+    500 12px/1.2 Geist,
+    system-ui,
+    sans-serif;
+}
+
+.glosule-action:hover:where(:not(:disabled)) {
+  border-color: currentColor;
+  outline: none;
+  text-decoration: underline;
+}
+
+.glosule-action:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+.glosule-action:disabled {
+  opacity: 0.5;
+  cursor: default;
+}

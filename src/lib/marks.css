@@ -1,0 +1,27 @@
+mark.glosule-mark[data-glosule-id] {
+  background-color: light-dark(
+    var(--glosule-light),
+    color-mix(in srgb, var(--glosule-dark) 45%, transparent)
+  );
+  mix-blend-mode: var(--glosule-mark-blend, multiply);
+  color-scheme: light;
+  color: inherit;
+  padding: 0;
+  font: inherit;
+}
+mark.glosule-mark[data-glosule-selected] {
+  outline: 2px solid currentColor;
+  outline-offset: -1px;
+}
+html.skin-theme-clientpref-night :is(mark.glosule-mark, glosule-controls) {
+  color-scheme: dark;
+  --glosule-mark-blend: normal;
+  --glosule-scheme: dark;
+}
+@media (prefers-color-scheme: dark) {
+  html.skin-theme-clientpref-os :is(mark.glosule-mark, glosule-controls) {
+    color-scheme: dark;
+    --glosule-mark-blend: normal;
+    --glosule-scheme: dark;
+  }
+}

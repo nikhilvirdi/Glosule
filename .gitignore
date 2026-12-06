@@ -1,0 +1,15 @@
+/AGENTS.md
+/ARCHITECTURE.md
+/QA.md
+/tests/
+/playwright.config.ts
+/vitest.config.ts
+/eslint.config.js
+/.prettierignore
+/.local-qa/
+*.pem
+node_modules/
+.wxt/
+.output/
+test-results/
+playwright-report/
