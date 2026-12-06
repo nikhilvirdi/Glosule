@@ -10,7 +10,7 @@ I made Glosule (pronounced GLOS-YUL) as a small Chrome extension for myself. I w
 
 For now, Glosule only works on Wikipedia. I might add support for Medium, Reddit, or Quora someday. If you're curious, give it a try. Getting started should take two or three minutes.
 
-## Screenshots and usage
+## User Guide
 
 Select a passage on Wikipedia to open Glosule's toolbar. It appears beside your selection with ten colors to choose from.
 
@@ -59,7 +59,7 @@ If you want to try Glosule, grab the ZIP and follow the steps below.
 3. Turn on **Developer mode**.
 4. Click **Load unpacked** and select the unzipped folder containing `manifest.json`.
 
-## Known limitations
+## Known limitations (of v0.1.0)
 
 - Glosule only works on Wikipedia articles.
 - You can't add notes to highlights yet.
