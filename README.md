@@ -1,10 +1,8 @@
 <p align="center">
-  <img src="assets/glosule-logo.png" alt="Glosule logo" width="360" />
+  <img src="assets/glosule-logo.png" alt="Glosule logo" width="332" />
 </p>
 
 <p align="center"><em>Mark what matters. Keep it as long as you want.</em></p>
-
-[Introduction](#introduction) · [About Glosule](#about-glosule) · [Screenshots and usage](#screenshots-and-usage) · [Data security and privacy](#data-security-and-privacy) · [Installation](#installation) · [Known limitations](#known-limitations) · [Built with](#built-with) · [Changelog](#changelog) · [License](#license)
 
 ## Introduction
 
