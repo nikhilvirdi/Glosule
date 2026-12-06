@@ -4,15 +4,11 @@
 
 <p align="center"><em>Mark what matters. Keep it as long as you want.</em></p>
 
-## Introduction
-
-Not everything I build is meant for everyone...
-
-Putting Glosule out in public goes against that a little. I made it for my own Wikipedia reading and figured someone with the same habit might want it too.
-
 ## About Glosule
 
-I wanted to mark passages as I read Wikipedia and find them again when I came back. Glosule is a Chrome extension for that one job. It works on Wikipedia articles.
+I made Glosule (pronounced GLOS-YUL) as a small Chrome extension for myself. I wanted to mark passages as I read Wikipedia and find them again when I came back. I was going to keep it to myself. "Not everything I build is meant for everyone..." Then I figured someone with the same reading habit might want it too, so I made it open source.
+
+For now, Glosule only works on Wikipedia. I might add support for Medium, Reddit, or Quora someday. If you're curious, give it a try. Getting started should take two or three minutes.
 
 ## Screenshots and usage
 
@@ -54,11 +50,11 @@ The `storage` permission lets Glosule save and restore your highlights. Access t
 
 Glosule requires Chrome 123 or later on a desktop operating system that supports Chrome extensions.
 
-Glosule is coming soon to the [Chrome Web Store](https://chromewebstore.google.com/).
+I'm holding off on the Chrome Web Store for now. I'm still a student, and I'm in no rush to pay the [one-time $5 developer registration fee](https://developer.chrome.com/docs/webstore/register/).
 
-To install manually from a GitHub release, use the extension ZIP from this repository's **Releases** page.
+If you want to try Glosule, grab the ZIP and follow the steps below.
 
-1. Download the Glosule extension ZIP and unzip it.
+1. Download the Glosule extension ZIP from [GitHub Releases](https://github.com/nikhilvirdi/glosule/releases) and unzip it.
 2. Open `chrome://extensions` in Chrome.
 3. Turn on **Developer mode**.
 4. Click **Load unpacked** and select the unzipped folder containing `manifest.json`.
